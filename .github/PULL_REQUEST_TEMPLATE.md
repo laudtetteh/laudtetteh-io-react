@@ -5,8 +5,23 @@
 <!-- Bullet list of what changed. -->
 -
 
+## Dependency impact
+<!-- What upstream/downstream surfaces were checked? Mark N/A with a concrete reason. -->
+- Generated artifacts:
+- Downstream install/upgrade:
+- Cross-agent/runtime parity:
+- Docs/examples:
+- Repository docs: `repository docs updated: <paths>` | `repository docs already accurate: <paths>` | `no repository doc: <reason>`
+- Persistent state:
+- Runtime/config dependencies:
+
 ## Closes
-Closes #
+<!-- Required when an issue exists, using the configured tracker (`issue-tracking:` in CLAUDE.md):
+     github → `Closes #123`; any other tracker → its reference (e.g. `ENG-123`) and a close
+     through that tracker's own workflow, never a GitHub close keyword; `none` → omit this
+     section; no issue at all → `# no-issue`. A GitHub `[#123]` in the title cross-references
+     but never closes. For partial work, under github write `Refs #123` and note the remaining
+     scope below. -->
 
 ## Test plan
 <!-- How was this verified? What did you check? -->
@@ -20,6 +35,12 @@ Closes #
 - [ ] Live browser validation completed at relevant responsive breakpoints, with before/after screenshots or notes for rendered UI changes
 - [ ] Self-reviewed diff
 - [ ] Commit message follows `type(scope): description [#N]`
+
+## Verification evidence
+<!-- Paste the /rig-verify block verbatim: change set, risk tier, review budget,
+     hooks, checks with exit codes, scope, and the Verified verdict.
+     A "Verified: NO" block is a blocker, not a summary. Re-run /rig-verify if
+     the head moved after the block was produced. -->
 
 ## Notes
 <!-- Trade-offs, follow-ups, known gaps. Delete if empty. -->
